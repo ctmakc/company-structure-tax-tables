@@ -1,0 +1,1466 @@
+{
+ "name": "company-structure-tax-tables",
+ "title": {
+  "en": "International company structures: tax and setup tables by business type",
+  "ru": "Международная компания под тип бизнеса: таблицы налогов и требований",
+  "uk": "Міжнародна компанія під тип бізнесу: таблиці податків і вимог"
+ },
+ "description": {
+  "en": "Open dataset: company options for IT agencies, SaaS, consultants, crypto and holdings; Cyprus 2026 tax reform, Bahamas and Marshall Islands IBC, Delaware and Wyoming LLC fees, UAE, Estonia and Georgia tax rules, CFC obligations. JSON and CSV in three languages.",
+  "ru": "Открытые данные: варианты компании для IT-агентства, SaaS, консультанта, криптопроекта и холдинга; налоговая реформа Кипра 2026, IBC Багам и Маршалловых островов, сборы LLC в Делавэре и Вайоминге, налоги ОАЭ, Эстонии и Грузии, обязанности по КИК. JSON и CSV на трёх языках.",
+  "uk": "Відкриті дані: варіанти компанії для IT-агенції, SaaS, консультанта, криптопроєкту та холдингу; податкова реформа Кіпру 2026, IBC Багамських і Маршаллових островів, збори LLC у Делавері та Вайомінгу, податки ОАЕ, Естонії та Грузії, обов’язки щодо КІК. JSON і CSV трьома мовами."
+ },
+ "as_of": "2026-11-07",
+ "license": "CC-BY-4.0",
+ "source": "https://offshora.com/",
+ "languages": [
+  "en",
+  "ru",
+  "uk"
+ ],
+ "blocks": [
+  {
+   "id": "it-agency",
+   "kind": "table",
+   "source": "industries/it-agency-international-company",
+   "codes": null,
+   "title": {
+    "en": "International Company for an IT Agency: Jurisdiction, Contracts and Tax",
+    "ru": "Компания для агентства в сфере IT: юрисдикция, договоры и налоги",
+    "uk": "Компанія для агенції у сфері IT: юрисдикція, договори й податки"
+   },
+   "url": {
+    "en": "https://offshora.com/en/industries/it-agency-international-company/",
+    "ru": "https://offshora.com/ru/industries/it-agency-international-company/",
+    "uk": "https://offshora.com/uk/industries/it-agency-international-company/"
+   },
+   "header": {
+    "en": [
+     "Option",
+     "Corporate income tax",
+     "What to consider"
+    ],
+    "ru": [
+     "Вариант",
+     "Налог на прибыль",
+     "Что учесть"
+    ],
+    "uk": [
+     "Варіант",
+     "Податок на прибуток",
+     "Що врахувати"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "United Kingdom (Ltd)",
+      "19% for profits up to £50,000, 25% above £250,000, partial relief in between",
+      "Companies House online registration fee of £100, annual confirmation statement of £50, a physical address in the country, identity verification of directors"
+     ],
+     [
+      "United States (LLC)",
+      "Depends on the form and the state",
+      "An LLC with one foreign owner files Form 5472; the penalty for failure to file is $25,000"
+     ],
+     [
+      "Estonia (OÜ)",
+      "22/78 on distributed profit",
+      "Tax is paid when dividends and other distributions are made; e-Residency does not confer tax residency"
+     ],
+     [
+      "A local company in the team's country",
+      "That country's rates",
+      "Simpler for employment contracts and employees' taxes"
+     ]
+    ],
+    "ru": [
+     [
+      "Великобритания (LTD)",
+      "19% при прибыли до £50 000, 25% свыше £250 000, между ними частичная льгота",
+      "Сбор Companies House за онлайн-регистрацию £100, ежегодный confirmation statement £50, физический адрес в стране, проверка личности директоров"
+     ],
+     [
+      "США (LLC)",
+      "Зависит от формы и штата",
+      "LLC с одним иностранным владельцем подаёт Form 5472; штраф за непредставление $25 000"
+     ],
+     [
+      "Эстония (OÜ)",
+      "22/78 при распределении прибыли",
+      "Налог платят при выплате дивидендов и других распределениях; e-Residency не даёт налогового резидентства"
+     ],
+     [
+      "Местная компания страны команды",
+      "Ставки этой страны",
+      "Проще с трудовыми договорами и налогами сотрудников"
+     ]
+    ],
+    "uk": [
+     [
+      "Велика Британія (Ltd)",
+      "19% за прибутку до £50 000, 25% понад £250 000, між ними часткова пільга",
+      "Збір Companies House за онлайн-реєстрацію £100, щорічний confirmation statement £50, фізична адреса в країні, верифікація особи директорів"
+     ],
+     [
+      "США (LLC)",
+      "Залежить від форми та штату",
+      "LLC з одним іноземним власником подає Form 5472; штраф за неподання $25 000"
+     ],
+     [
+      "Естонія (OÜ)",
+      "22/78 у разі розподілу прибутку",
+      "Податок сплачують під час виплати дивідендів та інших розподілів; e-Residency не дає податкового резидентства"
+     ],
+     [
+      "Місцева компанія країни команди",
+      "Ставки цієї країни",
+      "Простіше з трудовими договорами й податками працівників"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "A company for an IT agency with foreign clients: UK Ltd, US LLC or OÜ, permanent establishment, tax residency, ownership of the code and GDPR obligations.",
+    "ru": "Компания для IT агентства с зарубежными клиентами: UK LTD, US LLC или OÜ, постоянное представительство, налоговое резидентство, права на код и GDPR.",
+    "uk": "Компанія для IT-агенції із закордонними клієнтами: UK LTD, US LLC чи OÜ, постійне представництво, податкове резидентство, права на код і GDPR."
+   },
+   "tag": "IT"
+  },
+  {
+   "id": "saas",
+   "kind": "table",
+   "source": "industries/saas-company-jurisdiction",
+   "codes": null,
+   "title": {
+    "en": "SaaS Company Jurisdiction: Stripe, VAT and Code Ownership",
+    "ru": "Компания для SaaS: юрисдикция, Stripe, НДС и права на код",
+    "uk": "Компанія для SaaS: юрисдикція, Stripe, ПДВ і права на код"
+   },
+   "url": {
+    "en": "https://offshora.com/en/industries/saas-company-jurisdiction/",
+    "ru": "https://offshora.com/ru/industries/saas-company-jurisdiction/",
+    "uk": "https://offshora.com/uk/industries/saas-company-jurisdiction/"
+   },
+   "header": {
+    "en": [
+     "Jurisdiction",
+     "Corporate income tax",
+     "What to watch"
+    ],
+    "ru": [
+     "Юрисдикция",
+     "Налог на прибыль",
+     "На что обратить внимание"
+    ],
+    "uk": [
+     "Юрисдикція",
+     "Податок на прибуток",
+     "На що звернути увагу"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "United Kingdom (Ltd)",
+      "19–25% depending on profit",
+      "Companies House online registration fee of £100, annual confirmation statement of £50, identity verification of directors"
+     ],
+     [
+      "United States (Delaware C-Corp or LLC)",
+      "Depends on the form and the state",
+      "Stripe Atlas forms a C-Corp or an LLC in Delaware; an LLC with one foreign owner files Form 5472, with a $25,000 penalty for failure to file"
+     ],
+     [
+      "Estonia (OÜ)",
+      "22/78 on distributed profit",
+      "Tax is paid when dividends are distributed; e-Residency provides a digital signature and does not make the owner a tax resident"
+     ],
+     [
+      "Singapore",
+      "17%",
+      "Requires a director who is ordinarily resident in Singapore, and a company secretary"
+     ]
+    ],
+    "ru": [
+     [
+      "Великобритания (LTD)",
+      "19–25% в зависимости от прибыли",
+      "Сбор Companies House за онлайн-регистрацию £100, ежегодный confirmation statement £50, проверка личности директоров"
+     ],
+     [
+      "США (Delaware C-Corp или LLC)",
+      "Зависит от формы и штата",
+      "Stripe Atlas регистрирует в Делавэре C-Corp или LLC; LLC с одним иностранным владельцем подаёт Form 5472 со штрафом $25 000 за непредставление"
+     ],
+     [
+      "Эстония (OÜ)",
+      "22/78 при распределении прибыли",
+      "Налог платится при выплате дивидендов; e-Residency даёт цифровую подпись и не делает владельца налоговым резидентом"
+     ],
+     [
+      "Сингапур",
+      "17%",
+      "Нужен директор, который обычно проживает в Сингапуре, и секретарь"
+     ]
+    ],
+    "uk": [
+     [
+      "Велика Британія (Ltd)",
+      "19–25% залежно від прибутку",
+      "Збір Companies House за онлайн-реєстрацію £100, щорічний confirmation statement £50, верифікація особи директорів"
+     ],
+     [
+      "США (Delaware C-Corp або LLC)",
+      "Залежить від форми та штату",
+      "Stripe Atlas реєструє в Делавері C-Corp або LLC; LLC з одним іноземним власником подає Form 5472, штраф за неподання — $25 000"
+     ],
+     [
+      "Естонія (OÜ)",
+      "22/78 у разі розподілу прибутку",
+      "Податок сплачують під час виплати дивідендів; e-Residency дає цифровий підпис і не робить власника податковим резидентом"
+     ],
+     [
+      "Сінгапур",
+      "17%",
+      "Потрібні директор, який зазвичай проживає в Сінгапурі, і секретар"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "Where to register a SaaS company: Stripe availability by country, VAT on digital services in the EU and UK, corporate tax, code ownership and investors.",
+    "ru": "Где регистрировать компанию для SaaS: доступность Stripe по странам, НДС на цифровые услуги в ЕС и Великобритании, налог на прибыль, права на код и инвесторы.",
+    "uk": "Де реєструвати компанію для SaaS: Stripe за країнами, ПДВ на цифрові послуги в ЄС і Великій Британії, податок на прибуток, права на код та інвестори."
+   },
+   "tag": "SAAS"
+  },
+  {
+   "id": "consultants-freelancers",
+   "kind": "table",
+   "source": "industries/consultants-freelancers-company",
+   "codes": null,
+   "title": {
+    "en": "A Company Abroad for Freelancers and Consultants: When It Pays Off",
+    "ru": "Компания за рубежом для фрилансера и консультанта: когда она окупается",
+    "uk": "Компанія за кордоном для фрилансера й консультанта: коли вона окупається"
+   },
+   "url": {
+    "en": "https://offshora.com/en/industries/consultants-freelancers-company/",
+    "ru": "https://offshora.com/ru/industries/consultants-freelancers-company/",
+    "uk": "https://offshora.com/uk/industries/consultants-freelancers-company/"
+   },
+   "header": {
+    "en": [
+     "Option",
+     "Profit tax",
+     "Mandatory costs and reporting"
+    ],
+    "ru": [
+     "Вариант",
+     "Налог на прибыль",
+     "Обязательные расходы и отчётность"
+    ],
+    "uk": [
+     "Варіант",
+     "Податок на прибуток",
+     "Обов’язкові витрати та звітність"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "United Kingdom (Ltd)",
+      "19% on profit up to £50,000, 25% above £250,000",
+      "Companies House online registration fee of £100, confirmation statement at £50 a year, annual accounts and a tax return even with no turnover"
+     ],
+     [
+      "United States (single-member LLC)",
+      "Depends on the state and the LLC's classification",
+      "An LLC with a foreign owner files Form 5472 with a pro forma Form 1120 for each year in which there were transactions with the owner, including contributions and payouts; the penalty for failing to file is $25,000"
+     ],
+     [
+      "Estonia (OÜ)",
+      "22/78 on profit distribution",
+      "Tax is paid when dividends are paid out; e-Residency gives access to electronic services and does not give tax residency or a guarantee of banking services"
+     ]
+    ],
+    "ru": [
+     [
+      "Великобритания (LTD)",
+      "19% при прибыли до £50 000, 25% свыше £250 000",
+      "Сбор Companies House за онлайн-регистрацию £100, confirmation statement £50 в год, годовая отчётность и налоговая декларация даже без оборота"
+     ],
+     [
+      "США (LLC с одним владельцем)",
+      "Зависит от штата и квалификации LLC",
+      "LLC иностранного владельца подаёт Form 5472 с формальной декларацией 1120 за каждый год, когда были операции с владельцем, включая взносы и выплаты; штраф за непредставление $25 000"
+     ],
+     [
+      "Эстония (OÜ)",
+      "22/78 при распределении прибыли",
+      "Налог платят при выплате дивидендов; e-Residency даёт доступ к электронным услугам и не даёт налогового резидентства или гарантии банковского обслуживания"
+     ]
+    ],
+    "uk": [
+     [
+      "Велика Британія (Ltd)",
+      "19% за прибутку до £50 000, 25% понад £250 000",
+      "Збір Companies House за онлайн-реєстрацію £100, confirmation statement £50 на рік, річна звітність і податкова декларація навіть без обігу"
+     ],
+     [
+      "США (LLC з одним власником)",
+      "Залежить від штату та кваліфікації LLC",
+      "LLC іноземного власника подає Form 5472 з формальною декларацією 1120 за кожен рік, коли були операції з власником, зокрема внески й виплати; штраф за неподання $25 000"
+     ],
+     [
+      "Естонія (OÜ)",
+      "22/78 під час розподілу прибутку",
+      "Податок сплачують під час виплати дивідендів; e-Residency дає доступ до електронних послуг і не дає ні податкового резидентства, ні гарантії банківського обслуговування"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "A company abroad for a freelancer: UK Ltd, US LLC or Estonian OÜ, tax residency and the freelancer's taxes, reporting obligations and the break-even point.",
+    "ru": "Компания для фрилансера за рубежом: UK LTD, US LLC или OÜ в Эстонии, налоговое резидентство и налоги фрилансера, отчётность и точка окупаемости.",
+    "uk": "Компанія для фрилансера за кордоном: UK Ltd, US LLC чи OÜ в Естонії, податкове резидентство й податки фрилансера, звітність і точка окупності."
+   },
+   "tag": "FREELANCE"
+  },
+  {
+   "id": "crypto-web3",
+   "kind": "table",
+   "source": "industries/crypto-web3-company-structure",
+   "codes": null,
+   "title": {
+    "en": "Jurisdiction for a Crypto and Web3 Company: Licensing, MiCA and DAC8",
+    "ru": "Юрисдикция для криптокомпании и Web3: лицензии, MiCA и DAC8",
+    "uk": "Юрисдикція для криптокомпанії та Web3: ліцензії, MiCA і DAC8"
+   },
+   "url": {
+    "en": "https://offshora.com/en/industries/crypto-web3-company-structure/",
+    "ru": "https://offshora.com/ru/industries/crypto-web3-company-structure/",
+    "uk": "https://offshora.com/uk/industries/crypto-web3-company-structure/"
+   },
+   "header": {
+    "en": [
+     "Jurisdiction",
+     "Regime",
+     "What matters"
+    ],
+    "ru": [
+     "Юрисдикция",
+     "Режим",
+     "Что важно"
+    ],
+    "uk": [
+     "Юрисдикція",
+     "Режим",
+     "Що важливо"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "Singapore",
+      "Financial Services and Markets Act 2022, Payment Services Act",
+      "Since June 30, 2025, companies incorporated or operating in Singapore that provide payment token and capital markets token services only to clients abroad must hold a license; MAS has stated that it will generally not grant such licenses"
+     ],
+     [
+      "Dubai (UAE)",
+      "VARA regulator",
+      "VARA regulates virtual assets on the Dubai mainland and in its free zones, except DIFC"
+     ],
+     [
+      "British Virgin Islands",
+      "Virtual Assets Service Providers Act 2022",
+      "Since February 1, 2023, VASPs operating in or from the islands register with the BVI FSC; separate requirements apply to custody and exchanges, and an authorized representative and an approved auditor are mandatory"
+     ]
+    ],
+    "ru": [
+     [
+      "Сингапур",
+      "Financial Services and Markets Act 2022, Payment Services Act",
+      "С 30 июня 2025 года компании, зарегистрированные или работающие в Сингапуре, которые оказывают услуги с платёжными токенами и токенами финансовых инструментов только клиентам за рубежом, должны иметь лицензию; MAS заявил, что такие лицензии, как правило, выдавать не будет"
+     ],
+     [
+      "Дубай (ОАЭ)",
+      "Регулятор VARA",
+      "VARA регулирует виртуальные активы на материковой части Дубая и в его свободных зонах, кроме DIFC"
+     ],
+     [
+      "Британские Виргинские острова",
+      "Virtual Assets Service Providers Act 2022",
+      "С 1 февраля 2023 года VASP, работающие на островах или с островов, регистрируются в BVI FSC; отдельные требования для хранения активов и бирж, обязательны уполномоченный представитель и одобренный аудитор"
+     ]
+    ],
+    "uk": [
+     [
+      "Сінгапур",
+      "Financial Services and Markets Act 2022, Payment Services Act",
+      "З 30 червня 2025 року компанії, зареєстровані в Сінгапурі або які провадять там діяльність, які надають послуги з платіжними токенами й токенами фінансових інструментів лише клієнтам за кордоном, повинні мати ліцензію; MAS заявило, що такі ліцензії, як правило, видавати не буде"
+     ],
+     [
+      "Дубай (ОАЕ)",
+      "Регулятор VARA",
+      "VARA регулює віртуальні активи на материковій частині Дубая та в його вільних економічних зонах, крім DIFC"
+     ],
+     [
+      "Британські Віргінські Острови",
+      "Virtual Assets Service Providers Act 2022",
+      "З 1 лютого 2023 року VASP, які працюють на островах або з островів, реєструються в BVI FSC; окремі вимоги для зберігання активів і бірж, обов’язкові уповноважений представник і схвалений аудитор"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "Jurisdiction for a crypto or Web3 company: MiCA in the EU, DAC8 reporting from 2026, FATF standards, Singapore, Dubai and BVI regimes, banks and KYC.",
+    "ru": "Юрисдикция для криптокомпании и Web3: MiCA в ЕС, отчётность DAC8 с 2026 года, стандарты FATF, режимы Сингапура, Дубая и БВО, банки и KYC для проекта.",
+    "uk": "Юрисдикція для криптокомпанії та Web3: MiCA в ЄС, звітність DAC8 з 2026 року, стандарти FATF, режими Сінгапуру, Дубая та БВО, банки й KYC для проєкту."
+   },
+   "tag": "WEB3"
+  },
+  {
+   "id": "holding-company",
+   "kind": "table",
+   "source": "guides/international-holding-company",
+   "codes": null,
+   "title": {
+    "en": "International Holding Company: Dividends, Taxes and Choice of Country",
+    "ru": "Международная холдинговая компания: дивиденды, налоги и выбор страны",
+    "uk": "Міжнародна холдингова компанія: дивіденди, податки та вибір країни"
+   },
+   "url": {
+    "en": "https://offshora.com/en/guides/international-holding-company/",
+    "ru": "https://offshora.com/ru/guides/international-holding-company/",
+    "uk": "https://offshora.com/uk/guides/international-holding-company/"
+   },
+   "header": {
+    "en": [
+     "Option",
+     "What attracts",
+     "What to check"
+    ],
+    "ru": [
+     "Вариант",
+     "Чем привлекает",
+     "Что проверить"
+    ],
+    "uk": [
+     "Варіант",
+     "Чим приваблює",
+     "Що перевірити"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "BVI",
+      "Holding company and SPV for stakes and joint ventures",
+      "Tax treaties are checked for each subsidiary’s country; since 2025, beneficial ownership information has been filed with a government register, and the annual financial return is filed with the agent within 9 months"
+     ],
+     [
+      "Hong Kong",
+      "Regional holding company for Asian companies",
+      "The FSIE regime since 2023: foreign dividends and gains on the sale of stakes are taxed if the exemption conditions are not met"
+     ],
+     [
+      "EU country",
+      "Parent-Subsidiary Directive, tax treaties",
+      "Real presence and anti-abuse rules"
+     ]
+    ],
+    "ru": [
+     [
+      "БВО",
+      "Холдинг и SPV для долей и совместных проектов",
+      "Налоговые соглашения проверяют для каждой страны «дочки»; с 2025 года сведения о бенефициарах подаются в государственный реестр, годовой финансовый отчёт сдаётся агенту в течение 9 месяцев"
+     ],
+     [
+      "Гонконг",
+      "Региональный холдинг для азиатских компаний",
+      "Режим FSIE с 2023 года: иностранные дивиденды и прибыль от продажи долей облагаются, если не выполнены условия освобождения"
+     ],
+     [
+      "Страна ЕС",
+      "Директива о материнских компаниях, налоговые соглашения",
+      "Реальное присутствие и антизлоупотребительные правила"
+     ]
+    ],
+    "uk": [
+     [
+      "БВО",
+      "Холдинг і SPV для часток і спільних проєктів",
+      "Податкові договори перевіряють для кожної країни «дочки»; з 2025 року відомості про бенефіціарів подаються до державного реєстру, річний фінансовий звіт подається агенту протягом 9 місяців"
+     ],
+     [
+      "Гонконг",
+      "Регіональний холдинг для азійських компаній",
+      "Режим FSIE з 2023 року: іноземні дивіденди та прибуток від продажу часток оподатковуються, якщо не виконано умов звільнення"
+     ],
+     [
+      "Країна ЄС",
+      "Директива про материнські компанії, податкові договори",
+      "Реальна присутність і правила проти зловживань"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "International holding company: when you need one, withholding tax on dividends, the EU Parent-Subsidiary Directive, Pillar Two, the BVI and Hong Kong.",
+    "ru": "Международная холдинговая компания: когда она нужна, налог на дивиденды у источника, директива ЕС о материнских обществах, Pillar Two, БВО и Гонконг.",
+    "uk": "Міжнародна холдингова компанія: коли вона потрібна, податок на дивіденди у джерела, директива ЄС про материнські компанії, Pillar Two, БВО і Гонконг."
+   },
+   "tag": "HOLDING"
+  },
+  {
+   "id": "setup-uk-bvi-singapore",
+   "kind": "table",
+   "source": "guides/offshore-company-total-cost",
+   "codes": null,
+   "title": {
+    "en": "Offshore Company Cost: All Expenses Over 24 Months",
+    "ru": "Стоимость оффшорной компании: все расходы за 24 месяца",
+    "uk": "Вартість офшорної компанії: усі витрати за 24 місяці"
+   },
+   "url": {
+    "en": "https://offshora.com/en/guides/offshore-company-total-cost/",
+    "ru": "https://offshora.com/ru/guides/offshore-company-total-cost/",
+    "uk": "https://offshora.com/uk/guides/offshore-company-total-cost/"
+   },
+   "header": {
+    "en": [
+     "Item",
+     "UK Ltd",
+     "BVI",
+     "Singapore"
+    ],
+    "ru": [
+     "Статья",
+     "UK LTD",
+     "БВО",
+     "Сингапур"
+    ],
+    "uk": [
+     "Стаття",
+     "UK Ltd",
+     "БВО",
+     "Сінгапур"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "Registration",
+      "£100 online at Companies House",
+      "registry fee and agent services",
+      "S$315 at ACRA plus the provider"
+     ],
+     [
+      "Address",
+      "registered office in the United Kingdom",
+      "registered agent’s address",
+      "registered office in Singapore"
+     ],
+     [
+      "Management",
+      "director, identity verification at Companies House",
+      "director, beneficial ownership information in VIRRGIN",
+      "at least one director ordinarily resident in Singapore"
+     ],
+     [
+      "Company secretary",
+      "depending on the structure",
+      "registers of directors and members are filed through the agent",
+      "mandatory, appointed within 6 months"
+     ],
+     [
+      "Reporting",
+      "confirmation statement, accounts, Company Tax Return",
+      "annual financial return to the agent",
+      "annual return to ACRA, tax reporting to IRAS"
+     ],
+     [
+      "Bank",
+      "separate KYB check",
+      "separate KYB check",
+      "separate KYB check"
+     ]
+    ],
+    "ru": [
+     [
+      "Регистрация",
+      "£100 онлайн в Companies House",
+      "пошлина реестра и услуги агента",
+      "S$315 в ACRA плюс провайдер"
+     ],
+     [
+      "Адрес",
+      "registered office в Великобритании",
+      "адрес зарегистрированного агента",
+      "registered office в Сингапуре"
+     ],
+     [
+      "Руководство",
+      "директор, проверка личности в Companies House",
+      "директор, сведения о бенефициарах в VIRRGIN",
+      "минимум один директор, который обычно проживает в Сингапуре"
+     ],
+     [
+      "Секретарь",
+      "по структуре",
+      "реестры директоров и участников подаются через агента",
+      "обязателен, назначается в течение 6 месяцев"
+     ],
+     [
+      "Отчётность",
+      "confirmation statement, accounts, Company Tax Return",
+      "годовой финансовый отчёт агенту",
+      "annual return в ACRA, налоговая отчётность в IRAS"
+     ],
+     [
+      "Банк",
+      "отдельная проверка KYB",
+      "отдельная проверка KYB",
+      "отдельная проверка KYB"
+     ]
+    ],
+    "uk": [
+     [
+      "Реєстрація",
+      "£100 онлайн у Companies House",
+      "збір реєстру та послуги агента",
+      "S$315 в ACRA плюс провайдер"
+     ],
+     [
+      "Адреса",
+      "registered office у Великій Британії",
+      "адреса зареєстрованого агента",
+      "registered office у Сінгапурі"
+     ],
+     [
+      "Керівництво",
+      "директор, верифікація особи в Companies House",
+      "директор, відомості про бенефіціарів у VIRRGIN",
+      "щонайменше один директор, який зазвичай проживає в Сінгапурі"
+     ],
+     [
+      "Секретар",
+      "залежно від структури",
+      "реєстри директорів і учасників подаються через агента",
+      "обов’язковий, призначається протягом 6 місяців"
+     ],
+     [
+      "Звітність",
+      "confirmation statement, accounts, Company Tax Return",
+      "річний фінансовий звіт агенту",
+      "annual return до ACRA, податкова звітність до IRAS"
+     ],
+     [
+      "Банк",
+      "окрема перевірка KYB",
+      "окрема перевірка KYB",
+      "окрема перевірка KYB"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "Offshore company cost over two years, including after registration: government fees, agent, company secretary, reporting, accounting, banking and closure.",
+    "ru": "Стоимость оффшорной компании за два года и сколько стоит оффшор после регистрации: госпошлины, агент, секретарь, отчётность, бухгалтерия, банк, закрытие.",
+    "uk": "Вартість офшорної компанії за два роки й скільки коштує офшор після реєстрації: державні збори, агент, секретар, звітність, бухгалтерія, банк, закриття."
+   },
+   "tag": "GB / VG / SG"
+  },
+  {
+   "id": "cyprus-2026-reform",
+   "kind": "table",
+   "source": "jurisdictions/cyprus-company-registration",
+   "codes": null,
+   "title": {
+    "en": "Cyprus Company Registration in 2026: 15% Tax and 5% on Dividends",
+    "ru": "Регистрация компании на Кипре в 2026 году: налог 15% и дивиденды 5%",
+    "uk": "Реєстрація компанії на Кіпрі у 2026 році: податок 15% і дивіденди 5%"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/cyprus-company-registration/",
+    "ru": "https://offshora.com/ru/jurisdictions/cyprus-company-registration/",
+    "uk": "https://offshora.com/uk/jurisdictions/cyprus-company-registration/"
+   },
+   "header": {
+    "en": [
+     "Parameter",
+     "Before the reform",
+     "From 2026"
+    ],
+    "ru": [
+     "Параметр",
+     "До реформы",
+     "С 2026 года"
+    ],
+    "uk": [
+     "Параметр",
+     "До реформи",
+     "З 2026 року"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "Corporate income tax",
+      "12.5%",
+      "15%"
+     ],
+     [
+      "Special Defence Contribution on actual dividends",
+      "17%",
+      "5%"
+     ],
+     [
+      "Deemed dividend distribution",
+      "applied",
+      "abolished"
+     ],
+     [
+      "Carryforward of tax losses",
+      "5 years",
+      "7 years"
+     ],
+     [
+      "Stamp duty",
+      "charged",
+      "abolished"
+     ]
+    ],
+    "ru": [
+     [
+      "Корпоративный налог",
+      "12,5%",
+      "15%"
+     ],
+     [
+      "Сбор (Special Defence Contribution) с фактических дивидендов",
+      "17%",
+      "5%"
+     ],
+     [
+      "Условное распределение дивидендов (deemed dividend distribution)",
+      "действовало",
+      "отменено"
+     ],
+     [
+      "Перенос налоговых убытков",
+      "5 лет",
+      "7 лет"
+     ],
+     [
+      "Гербовый сбор (stamp duty)",
+      "взимался",
+      "отменён"
+     ]
+    ],
+    "uk": [
+     [
+      "Корпоративний податок",
+      "12,5%",
+      "15%"
+     ],
+     [
+      "Спеціальний оборонний збір (Special Defence Contribution) із фактичних дивідендів",
+      "17%",
+      "5%"
+     ],
+     [
+      "Умовний розподіл дивідендів (deemed dividend distribution)",
+      "діяв",
+      "скасовано"
+     ],
+     [
+      "Перенесення податкових збитків",
+      "5 років",
+      "7 років"
+     ],
+     [
+      "Гербовий збір (stamp duty)",
+      "стягувався",
+      "скасовано"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "Cyprus company registration after the 2026 reform: 15% corporate tax, 5% contribution on dividends, end of deemed distribution, 7-year loss carryforward, VAT.",
+    "ru": "Регистрация компании на Кипре после реформы 2026 года: корпоративный налог 15%, сбор с дивидендов 5%, отмена условного распределения, убытки 7 лет, НДС.",
+    "uk": "Реєстрація компанії на Кіпрі після реформи 2026 року: корпоративний податок 15%, збір із дивідендів 5%, скасування умовного розподілу, збитки 7 років, ПДВ."
+   },
+   "tag": "CY"
+  },
+  {
+   "id": "bahamas-ibc",
+   "kind": "table",
+   "source": "jurisdictions/bahamas-company-registration",
+   "codes": null,
+   "title": {
+    "en": "How to Register a Company in the Bahamas: Taxes, Substance and Reporting",
+    "ru": "Как зарегистрировать компанию на Багамах: налоги, substance и отчётность",
+    "uk": "Як зареєструвати компанію на Багамах: податки, substance і звітність"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/bahamas-company-registration/",
+    "ru": "https://offshora.com/ru/jurisdictions/bahamas-company-registration/",
+    "uk": "https://offshora.com/uk/jurisdictions/bahamas-company-registration/"
+   },
+   "header": {
+    "en": [
+     "Parameter",
+     "What applies"
+    ],
+    "ru": [
+     "Параметр",
+     "Что действует"
+    ],
+    "uk": [
+     "Параметр",
+     "Що діє"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "Company form",
+      "IBC under the International Business Companies Act (Ch. 309)"
+     ],
+     [
+      "Who provides corporate services",
+      "licensees under the Financial and Corporate Service Providers Act, 2020, supervised by the Securities Commission of The Bahamas"
+     ],
+     [
+      "Beneficial owners",
+      "the agent keeps a database under the Register of Beneficial Ownership Act, 2018, connected to the BOSS system"
+     ],
+     [
+      "Economic substance",
+      "Commercial Entities (Substance Requirements) Act, 2023: report through the agent no later than 9 months after the end of the financial year"
+     ],
+     [
+      "Profit tax",
+      "Domestic Minimum Top-Up Tax of 15% only for groups with revenue of €750 million or more"
+     ],
+     [
+      "EU list of October 9, 2026",
+      "the Bahamas is neither on the list of non-cooperative jurisdictions nor in Annex II"
+     ]
+    ],
+    "ru": [
+     [
+      "Форма компании",
+      "IBC по International Business Companies Act (Ch. 309)"
+     ],
+     [
+      "Кто оказывает корпоративные услуги",
+      "лицензиаты по Financial and Corporate Service Providers Act, 2020, надзор — Securities Commission of The Bahamas"
+     ],
+     [
+      "Бенефициары",
+      "агент ведёт базу по Register of Beneficial Ownership Act, 2018, она подключена к системе BOSS"
+     ],
+     [
+      "Экономическое присутствие",
+      "Commercial Entities (Substance Requirements) Act, 2023: отчёт через агента не позднее 9 месяцев после конца финансового года"
+     ],
+     [
+      "Налог на прибыль",
+      "Domestic Minimum Top-Up Tax 15% только для групп с выручкой от €750 млн"
+     ],
+     [
+      "Список ЕС от 9 октября 2026 года",
+      "Багам нет ни в списке некооперативных юрисдикций, ни в приложении II"
+     ]
+    ],
+    "uk": [
+     [
+      "Форма компанії",
+      "IBC за International Business Companies Act (Ch. 309)"
+     ],
+     [
+      "Хто надає корпоративні послуги",
+      "ліцензіати за Financial and Corporate Service Providers Act, 2020, нагляд — Securities Commission of The Bahamas"
+     ],
+     [
+      "Бенефіціари",
+      "агент веде базу за Register of Beneficial Ownership Act, 2018, її підключено до системи BOSS"
+     ],
+     [
+      "Економічна присутність",
+      "Commercial Entities (Substance Requirements) Act, 2023: звіт через агента не пізніше ніж через 9 місяців після закінчення фінансового року"
+     ],
+     [
+      "Податок на прибуток",
+      "Domestic Minimum Top-Up Tax 15% лише для груп із виторгом від €750 млн"
+     ],
+     [
+      "Перелік ЄС від 9 жовтня 2026 року",
+      "Багам немає ні в переліку юрисдикцій, що не співпрацюють у податкових цілях, ні в додатку II"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "Bahamas offshore company: how to register an IBC through a licensed agent, beneficial ownership register, 9-month substance report, DMTT tax, EU list.",
+    "ru": "Оффшор на Багамах: как зарегистрировать компанию IBC через лицензированного агента, реестр бенефициаров, отчёт о substance за 9 месяцев, налог DMTT, список ЕС.",
+    "uk": "Офшор на Багамах: як зареєструвати IBC через ліцензованого агента, реєстр бенефіціарів, звіт про substance за 9 місяців, податок DMTT, перелік ЄС."
+   },
+   "tag": "BS"
+  },
+  {
+   "id": "marshall-islands-ibc",
+   "kind": "table",
+   "source": "jurisdictions/marshall-islands-company",
+   "codes": null,
+   "title": {
+    "en": "Marshall Islands Company Formation: Tax, Reporting and Shipping",
+    "ru": "Регистрация компании на Маршалловых островах: налоги, отчётность и судоходство",
+    "uk": "Реєстрація компанії на Маршаллових Островах: податки, звітність і судноплавство"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/marshall-islands-company/",
+    "ru": "https://offshora.com/ru/jurisdictions/marshall-islands-company/",
+    "uk": "https://offshora.com/uk/jurisdictions/marshall-islands-company/"
+   },
+   "header": {
+    "en": [
+     "Parameter",
+     "What applies"
+    ],
+    "ru": [
+     "Параметр",
+     "Что действует"
+    ],
+    "uk": [
+     "Параметр",
+     "Що діє"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "Form",
+      "IBC under the Business Corporations Act (RMI Associations Law), also LLCs and partnerships"
+     ],
+     [
+      "Corporate law",
+      "according to the registry, modeled on the corporate law of the State of Delaware"
+     ],
+     [
+      "Local taxes",
+      "non-resident RMI entities are exempt from RMI taxes by law"
+     ],
+     [
+      "Minimum structure",
+      "one shareholder, one director, a secretary"
+     ],
+     [
+      "Filings with the registry",
+      "no annual return or audited accounts are filed; the IBC keeps the records required by law"
+     ],
+     [
+      "Substance report",
+      "annually, within 12 months after the anniversary of registration"
+     ],
+     [
+      "EU list of October 9, 2026",
+      "the Marshall Islands are neither on the list of non-cooperative jurisdictions nor in Annex II"
+     ]
+    ],
+    "ru": [
+     [
+      "Форма",
+      "IBC по Business Corporations Act (Associations Law RMI), также LLC и партнёрства"
+     ],
+     [
+      "Корпоративное право",
+      "по описанию реестра, построено на модели корпоративного права штата Делавэр"
+     ],
+     [
+      "Местные налоги",
+      "нерезидентные компании RMI освобождены от налогов RMI по закону"
+     ],
+     [
+      "Минимальный состав",
+      "один акционер, один директор, секретарь"
+     ],
+     [
+      "Отчётность в реестр",
+      "годовой отчёт и аудированная отчётность не подаются; IBC хранит предусмотренные законом сведения"
+     ],
+     [
+      "Отчёт о substance",
+      "ежегодно, в течение 12 месяцев после годовщины регистрации"
+     ],
+     [
+      "Список ЕС от 9 октября 2026 года",
+      "Маршалловых островов нет ни в списке некооперативных юрисдикций, ни в приложении II"
+     ]
+    ],
+    "uk": [
+     [
+      "Форма",
+      "IBC за Business Corporations Act (Associations Law РМО), також LLC і партнерства"
+     ],
+     [
+      "Корпоративне право",
+      "за описом реєстру, побудоване на моделі корпоративного права штату Делавер"
+     ],
+     [
+      "Місцеві податки",
+      "нерезидентні компанії РМО звільнені від податків РМО за законом"
+     ],
+     [
+      "Мінімальний склад",
+      "один акціонер, один директор, секретар"
+     ],
+     [
+      "Звітність до реєстру",
+      "річний звіт і аудована звітність не подаються; IBC зберігає передбачені законом відомості"
+     ],
+     [
+      "Звіт про substance",
+      "щороку, протягом 12 місяців після річниці реєстрації"
+     ],
+     [
+      "Перелік ЄС від 9 жовтня 2026 року",
+      "Маршаллових Островів немає ні в переліку юрисдикцій, що не співпрацюють у податкових цілях, ні в додатку II"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "Marshall Islands offshore company: IBC formation under the Business Corporations Act, local tax exemption, substance report, beneficial owners and banking.",
+    "ru": "Оффшор на Маршалловых островах: регистрация компании IBC по Business Corporations Act, освобождение от местных налогов, отчёт о substance, бенефициары и банк.",
+    "uk": "Офшор на Маршаллових Островах: реєстрація IBC за Business Corporations Act, звільнення від місцевих податків, звіт про substance, бенефіціари й банк."
+   },
+   "tag": "MH"
+  },
+  {
+   "id": "delaware-vs-wyoming-llc-fees",
+   "kind": "table",
+   "source": "jurisdictions/us-llc-registration",
+   "codes": [
+    "US-DE",
+    "US-WY"
+   ],
+   "title": {
+    "en": "How to Form a US LLC as a Non-Resident: EIN, Form 5472 and Taxes",
+    "ru": "Как открыть LLC в США нерезиденту: EIN, Form 5472 и налоги",
+    "uk": "Як відкрити LLC у США нерезиденту: EIN, Form 5472 і податки"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/us-llc-registration/",
+    "ru": "https://offshora.com/ru/jurisdictions/us-llc-registration/",
+    "uk": "https://offshora.com/uk/jurisdictions/us-llc-registration/"
+   },
+   "header": {
+    "en": [
+     "",
+     "Delaware",
+     "Wyoming"
+    ],
+    "ru": [
+     "",
+     "Делавэр",
+     "Вайоминг"
+    ],
+    "uk": [
+     "",
+     "Делавер",
+     "Вайомінг"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "Annual LLC payment",
+      "$400 tax, due by June 1",
+      "license tax from $60 (or 0.0002 of the assets located in the state, if greater)"
+     ],
+     [
+      "LLC formation",
+      "per Division of Corporations fees",
+      "Articles of Organization: $100"
+     ],
+     [
+      "Detailed guide",
+      "Delaware company formation",
+      "Wyoming LLC formation"
+     ]
+    ],
+    "ru": [
+     [
+      "Ежегодный платёж LLC",
+      "налог $400, срок — до 1 июня",
+      "license tax от $60 (или 0,0002 от активов в штате, если больше)"
+     ],
+     [
+      "Регистрация LLC",
+      "по тарифам Division of Corporations",
+      "Articles of Organization — $100"
+     ],
+     [
+      "Подробный разбор",
+      "компания в Делавэре",
+      "LLC в Вайоминге"
+     ]
+    ],
+    "uk": [
+     [
+      "Щорічний платіж LLC",
+      "податок $400, строк — до 1 червня",
+      "license tax від $60 (або 0,0002 від активів у штаті, якщо більше)"
+     ],
+     [
+      "Реєстрація LLC",
+      "за тарифами Division of Corporations",
+      "Articles of Organization — $100"
+     ],
+     [
+      "Детальний розбір",
+      "компанія в Делавері",
+      "LLC у Вайомінгу"
+     ]
+    ]
+   },
+   "summary": {
+    "en": "How a foreign owner can form an LLC in the US: tax classification, an EIN without a US address, Form 5472 and the $25,000 penalty, BOI and state costs.",
+    "ru": "Как открыть LLC в США иностранному владельцу: налоговая классификация, EIN без адреса в США, Form 5472 и штраф $25 000, BOI и расходы штата.",
+    "uk": "Як іноземному власнику відкрити LLC у США: податкова класифікація, EIN без адреси у США, Form 5472 і штраф $25 000, BOI та витрати штату."
+   }
+  },
+  {
+   "id": "uae-corporate-tax",
+   "kind": "list",
+   "source": "jurisdictions/uae-free-zone-company",
+   "title": {
+    "en": "Corporate tax rates",
+    "ru": "Ставки корпоративного налога",
+    "uk": "Ставки корпоративного податку"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/uae-free-zone-company/",
+    "ru": "https://offshora.com/ru/jurisdictions/uae-free-zone-company/",
+    "uk": "https://offshora.com/uk/jurisdictions/uae-free-zone-company/"
+   },
+   "items": {
+    "en": [
+     "0% on the portion of taxable income up to AED 375,000 per tax period, regardless of the number of business activities;",
+     "9% on income above AED 375,000.",
+     "0% on Qualifying Income;",
+     "9% on taxable income that does not meet the definition of Qualifying Income."
+    ],
+    "ru": [
+     "0% на часть налогооблагаемой прибыли до AED 375 000 за налоговый период, независимо от числа видов деятельности;",
+     "9% на прибыль сверх AED 375 000.",
+     "0% на Qualifying Income;",
+     "9% на налогооблагаемый доход, который под определение Qualifying Income не подпадает."
+    ],
+    "uk": [
+     "0% на частину оподатковуваного прибутку до AED 375 000 за податковий період, незалежно від кількості видів діяльності;",
+     "9% на прибуток понад AED 375 000.",
+     "0% на Qualifying Income;",
+     "9% на оподатковуваний дохід, який під визначення Qualifying Income не підпадає."
+    ]
+   },
+   "page_title": {
+    "en": "UAE Free Zone Company Setup: 0% and 9% Tax, QFZP and Banking",
+    "ru": "Регистрация компании в свободной зоне ОАЭ: налог 0% и 9%, QFZP и банк",
+    "uk": "Реєстрація компанії у вільній економічній зоні ОАЕ: податок 0% і 9%, QFZP і банк"
+   },
+   "tag": "AE"
+  },
+  {
+   "id": "uae-qfzp-conditions",
+   "kind": "list",
+   "source": "jurisdictions/uae-free-zone-company",
+   "title": {
+    "en": "Conditions for QFZP status",
+    "ru": "Условия статуса QFZP",
+    "uk": "Умови статусу QFZP"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/uae-free-zone-company/",
+    "ru": "https://offshora.com/ru/jurisdictions/uae-free-zone-company/",
+    "uk": "https://offshora.com/uk/jurisdictions/uae-free-zone-company/"
+   },
+   "items": {
+    "en": [
+     "maintain adequate substance in the UAE;",
+     "derive Qualifying Income within the meaning of the Cabinet Decision;",
+     "comply with transfer pricing rules and keep transfer pricing documentation;",
+     "not elect to be subject to the general corporate tax regime in full."
+    ],
+    "ru": [
+     "поддерживать достаточное экономическое присутствие (adequate substance) в ОАЭ;",
+     "получать Qualifying Income в смысле решения Кабинета министров;",
+     "соблюдать правила трансфертного ценообразования и вести документацию по ним;",
+     "не заявлять выбор о полном применении общего режима корпоративного налога."
+    ],
+    "uk": [
+     "підтримувати достатню економічну присутність (adequate substance) в ОАЕ;",
+     "отримувати Qualifying Income у значенні рішення Кабінету міністрів;",
+     "дотримуватися правил трансфертного ціноутворення й вести документацію щодо них;",
+     "не заявляти вибору про повне застосування загального режиму корпоративного податку."
+    ]
+   },
+   "page_title": {
+    "en": "UAE Free Zone Company Setup: 0% and 9% Tax, QFZP and Banking",
+    "ru": "Регистрация компании в свободной зоне ОАЭ: налог 0% и 9%, QFZP и банк",
+    "uk": "Реєстрація компанії у вільній економічній зоні ОАЕ: податок 0% і 9%, QFZP і банк"
+   },
+   "tag": "AE"
+  },
+  {
+   "id": "estonia-ou-profit-tax",
+   "kind": "list",
+   "source": "jurisdictions/estonia-ou-registration",
+   "title": {
+    "en": "How an OÜ's profit is taxed",
+    "ru": "Как облагается прибыль OÜ",
+    "uk": "Як оподатковується прибуток OÜ"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/estonia-ou-registration/",
+    "ru": "https://offshora.com/ru/jurisdictions/estonia-ou-registration/",
+    "uk": "https://offshora.com/uk/jurisdictions/estonia-ou-registration/"
+   },
+   "items": {
+    "en": [
+     "if the company does not distribute profit and invests it in the business, no tax liability arises;",
+     "dividends are taxed at 22/78: for every EUR 78 paid out, the company pays EUR 22 of tax (that is 22% of the gross amount);",
+     "the reduced 14/86 rate for regularly paid dividends was abolished from January 1, 2025;",
+     "the standard VAT rate is 24%."
+    ],
+    "ru": [
+     "если компания не распределяет прибыль и вкладывает её в бизнес, налогового обязательства не возникает;",
+     "дивиденды облагаются по ставке 22/78: на каждые 78 евро выплаты компания платит 22 евро налога (это 22% от суммы до налога);",
+     "пониженная ставка 14/86 для регулярно выплачиваемых дивидендов отменена с 1 января 2025 года;",
+     "стандартная ставка НДС — 24%."
+    ],
+    "uk": [
+     "якщо компанія не розподіляє прибуток і вкладає його в бізнес, податкового зобов’язання не виникає;",
+     "дивіденди оподатковуються за ставкою 22/78: на кожні 78 євро виплати компанія сплачує 22 євро податку (це 22% від суми до оподаткування);",
+     "знижену ставку 14/86 для регулярно виплачуваних дивідендів скасовано з 1 січня 2025 року;",
+     "стандартна ставка ПДВ — 24%."
+    ]
+   },
+   "page_title": {
+    "en": "How to Register an Estonian OÜ: 22/78 Tax, e-Residency and Annual Reports",
+    "ru": "Как открыть компанию OÜ в Эстонии: налог 22/78, e-Residency и отчёты",
+    "uk": "Як відкрити компанію OÜ в Естонії: податок 22/78, e-Residency і звіти"
+   },
+   "tag": "EE"
+  },
+  {
+   "id": "estonia-e-residency",
+   "kind": "list",
+   "source": "jurisdictions/estonia-ou-registration",
+   "title": {
+    "en": "What e-Residency gives you and what it does not",
+    "ru": "Что даёт e-Residency и чего не даёт",
+    "uk": "Що дає e-Residency і чого не дає"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/estonia-ou-registration/",
+    "ru": "https://offshora.com/ru/jurisdictions/estonia-ou-registration/",
+    "uk": "https://offshora.com/uk/jurisdictions/estonia-ou-registration/"
+   },
+   "items": {
+    "en": [
+     "does not grant citizenship, the right to live in Estonia or the right to enter Estonia and the EU;",
+     "does not confer tax residency and does not exempt you from taxes in other countries;",
+     "for Estonian tax law purposes, an e-resident is treated as a non-resident."
+    ],
+    "ru": [
+     "не даёт гражданства, права жить в Эстонии или въезжать в Эстонию и ЕС;",
+     "не даёт налогового резидентства и не освобождает от налогов в других странах;",
+     "для целей эстонского налогового права e-резидент считается нерезидентом."
+    ],
+    "uk": [
+     "не дає громадянства, права жити в Естонії чи в’їжджати до Естонії та ЄС;",
+     "не дає податкового резидентства й не звільняє від податків в інших країнах;",
+     "для цілей естонського податкового права e-резидент Естонії вважається нерезидентом."
+    ]
+   },
+   "page_title": {
+    "en": "How to Register an Estonian OÜ: 22/78 Tax, e-Residency and Annual Reports",
+    "ru": "Как открыть компанию OÜ в Эстонии: налог 22/78, e-Residency и отчёты",
+    "uk": "Як відкрити компанію OÜ в Естонії: податок 22/78, e-Residency і звіти"
+   },
+   "tag": "EE"
+  },
+  {
+   "id": "georgia-profit-tax",
+   "kind": "list",
+   "source": "jurisdictions/georgia-company-registration",
+   "title": {
+    "en": "Profit tax",
+    "ru": "Налог на прибыль",
+    "uk": "Податок на прибуток"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/georgia-company-registration/",
+    "ru": "https://offshora.com/ru/jurisdictions/georgia-company-registration/",
+    "uk": "https://offshora.com/uk/jurisdictions/georgia-company-registration/"
+   },
+   "items": {
+    "en": [
+     "distributed profit;",
+     "expenses and other payments not related to economic activity;",
+     "free-of-charge supplies of goods and services and free-of-charge transfers of funds;",
+     "representation expenses above the set limit."
+    ],
+    "ru": [
+     "распределённую прибыль;",
+     "расходы и иные выплаты, не связанные с экономической деятельностью;",
+     "безвозмездную поставку товаров и услуг и безвозмездную передачу средств;",
+     "представительские расходы сверх установленного лимита."
+    ],
+    "uk": [
+     "розподілений прибуток;",
+     "витрати та інші виплати, не пов’язані з економічною діяльністю;",
+     "безоплатне постачання товарів і послуг та безоплатну передачу коштів;",
+     "представницькі витрати понад встановлений ліміт."
+    ]
+   },
+   "page_title": {
+    "en": "How to Open a Company in Georgia: 15% Tax on Distributions and 1% Status",
+    "ru": "Как открыть компанию в Грузии: налог 15% на распределение и статус 1%",
+    "uk": "Як відкрити компанію в Грузії: податок 15% на розподіл і статус 1%"
+   },
+   "tag": "GE"
+  },
+  {
+   "id": "georgia-small-business",
+   "kind": "list",
+   "source": "jurisdictions/georgia-company-registration",
+   "title": {
+    "en": "Small business status: 1% for individual entrepreneurs only",
+    "ru": "Статус малого бизнеса: 1% только для ИП",
+    "uk": "Статус малого бізнесу: 1% лише для підприємців"
+   },
+   "url": {
+    "en": "https://offshora.com/en/jurisdictions/georgia-company-registration/",
+    "ru": "https://offshora.com/ru/jurisdictions/georgia-company-registration/",
+    "uk": "https://offshora.com/uk/jurisdictions/georgia-company-registration/"
+   },
+   "items": {
+    "en": [
+     "a rate of 1% on income up to GEL 500,000 per calendar year;",
+     "above GEL 500,000, 3% from the month the threshold is exceeded until the end of the year;",
+     "the status is revoked if gross income exceeded GEL 500,000 for two consecutive calendar years;",
+     "the status is also revoked for certain violations, for example three or more penalties for cash discipline within a year."
+    ],
+    "ru": [
+     "ставка 1% с дохода в пределах GEL 500 000 за календарный год;",
+     "при превышении GEL 500 000 — 3% с месяца превышения до конца года;",
+     "статус отзывают, если валовой доход превышал GEL 500 000 два календарных года подряд;",
+     "статус также отзывают за отдельные нарушения, например за три и более штрафа за кассовую дисциплину в течение года."
+    ],
+    "uk": [
+     "ставка 1% з доходу в межах GEL 500 000 за календарний рік;",
+     "у разі перевищення GEL 500 000 — 3% з місяця перевищення до кінця року;",
+     "статус відкликають, якщо валовий дохід перевищував GEL 500 000 два календарні роки поспіль;",
+     "статус також відкликають за окремі порушення, наприклад за три й більше штрафи за касову дисципліну протягом року."
+    ]
+   },
+   "page_title": {
+    "en": "How to Open a Company in Georgia: 15% Tax on Distributions and 1% Status",
+    "ru": "Как открыть компанию в Грузии: налог 15% на распределение и статус 1%",
+    "uk": "Як відкрити компанію в Грузії: податок 15% на розподіл і статус 1%"
+   },
+   "tag": "GE"
+  },
+  {
+   "id": "cfc-obligations-russia",
+   "kind": "table",
+   "source": "guides/controlled-foreign-companies-cfc",
+   "codes": null,
+   "title": {
+    "en": "CFC Rules for a Foreign Company: What an Offshore Company Owner Needs to Know",
+    "ru": "Правила КИК для иностранной компании: что должен знать владелец оффшора",
+    "uk": "Правила КІК для іноземної компанії: що має знати власник офшору"
+   },
+   "url": {
+    "en": "https://offshora.com/en/guides/controlled-foreign-companies-cfc/",
+    "ru": "https://offshora.com/ru/guides/controlled-foreign-companies-cfc/",
+    "uk": "https://offshora.com/uk/guides/controlled-foreign-companies-cfc/"
+   },
+   "header": {
+    "en": [
+     "Obligation",
+     "Deadline",
+     "Penalty for breach"
+    ],
+    "ru": [
+     "Обязанность",
+     "Срок",
+     "Штраф за нарушение"
+    ],
+    "uk": [
+     "Обов’язок",
+     "Строк",
+     "Штраф за порушення"
+    ]
+   },
+   "rows": {
+    "en": [
+     [
+      "Notification of participation in a foreign organization",
+      "3 months from the date participation arises, changes or ends",
+      "RUB 50,000 per organization"
+     ],
+     [
+      "CFC notification",
+      "by April 30 of the year following the tax period",
+      "RUB 500,000 per CFC"
+     ],
+     [
+      "CFC financial statements (and the auditor's report, if an audit is mandatory or has been carried out)",
+      "together with the CFC notification",
+      "RUB 500,000"
+     ]
+    ],
+    "ru": [
+     [
+      "Уведомление об участии в иностранной организации",
+      "3 месяца с даты возникновения, изменения или прекращения участия",
+      "50 000 руб. за каждую организацию"
+     ],
+     [
+      "Уведомление о КИК",
+      "до 30 апреля года, следующего за налоговым периодом",
+      "500 000 руб. за каждую КИК"
+     ],
+     [
+      "Финансовая отчётность КИК (и аудиторское заключение, если аудит обязателен или проведён)",
+      "вместе с уведомлением о КИК",
+      "500 000 руб."
+     ]
+    ],
+    "uk": [
+     [
+      "Повідомлення про участь в іноземній організації",
+      "3 місяці з дати виникнення, зміни чи припинення участі",
+      "50 000 руб. за кожну організацію"
+     ],
+     [
+      "Повідомлення про КІК",
+      "до 30 квітня року, наступного за податковим періодом",
+      "500 000 руб. за кожну КІК"
+     ],
+     [
+      "Фінансова звітність КІК (і аудиторський висновок, якщо аудит обов’язковий або його проведено)",
+      "разом із повідомленням про КІК",
+      "500 000 руб."
+     ]
+    ]
+   },
+   "summary": {
+    "en": "CFC rules for a foreign company and its owner: control thresholds in the EU (ATAD), Russia and Canada, notifications, deadlines, penalties, RUB 10M exemption.",
+    "ru": "Правила КИК для иностранной компании и её владельца: пороги контроля в ЕС (ATAD), России и Канаде, уведомления, сроки, штрафы и освобождение до 10 млн рублей.",
+    "uk": "Правила КІК для іноземної компанії та її власника: пороги контролю в ЄС (ATAD), Росії й Канаді, повідомлення, строки, штрафи та звільнення до 10 млн рублів."
+   },
+   "tag": "CFC · RU"
+  }
+ ]
+}
